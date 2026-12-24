@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Borrador Fácil</string>
+
+    <string name="access_title">Limpia tu galería deslizando</string>
+    <string name="access_why">Para mostrarte tus fotos y videos, la app necesita permiso para verlos.</string>
+    <string name="access_privacy">Tus fotos nunca salen del teléfono: la app no tiene acceso a internet.</string>
+    <string name="access_button">Permitir acceso</string>
+    <string name="access_settings_hint">Si no aparece el aviso de permiso, actívalo desde los ajustes de la app.</string>
+    <string name="access_settings_button">Abrir ajustes</string>
+
+    <string name="filter_all">Todo</string>
+    <string name="filter_photos">Fotos</string>
+    <string name="filter_videos">Videos</string>
+    <string name="marked_button">Marcadas (%1$d)</string>
+
+    <string name="partial_notice">Solo ves las fotos que elegiste</string>
+    <string name="partial_button">Elegir más</string>
+
+    <string name="action_delete">Borrar</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_keep">Conservar</string>
+    <string name="stamp_delete">BORRAR</string>
+    <string name="stamp_keep">CONSERVAR</string>
+
+    <string name="photo_description">Foto %1$s</string>
+    <string name="video_description">Video %1$s</string>
+    <string name="unreadable">No se pudo abrir este archivo</string>
+    <string name="video_play">Reproducir video</string>
+    <string name="video_pause">Pausar video</string>
+    <string name="video_error">No se pudo reproducir el video. Puedes deslizarlo igual.</string>
+
+    <string name="empty_gallery">No hay fotos ni videos para revisar.</string>
+    <string name="finished_title">Ya revisaste todo</string>
+    <string name="finished_review_marked">Revisar y borrar las marcadas</string>
+    <string name="finished_review_kept">Revisar de nuevo las conservadas</string>
+    <string name="filtered_title_photos">No quedan fotos por revisar</string>
+    <string name="filtered_title_videos">No quedan videos por revisar</string>
+    <string name="filtered_show_all">Ver todo</string>
+
+    <string name="marked_title">Marcadas para borrar</string>
+    <string name="marked_summary">%1$s · %2$s</string>
+    <string name="marked_hint">Toca una para conservarla.</string>
+    <string name="marked_empty">No hay nada marcado.</string>
+    <string name="marked_rescue">Conservar %1$s</string>
+    <string name="marked_note">Android te pedirá confirmación. El espacio se libera cuando se vacía la papelera, en unos 30 días.</string>
+    <string name="back">Volver</string>
+
+    <string name="message_trashed">%1$s en la papelera</string>
+    <string name="message_failed">No se pudo completar. Inténtalo de nuevo.</string>
+</resources>

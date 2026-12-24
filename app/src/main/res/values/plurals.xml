@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="marked_count">
+        <item quantity="one">%d archivo</item>
+        <item quantity="many">%d de archivos</item>
+        <item quantity="other">%d archivos</item>
+    </plurals>
+    <plurals name="move_to_trash">
+        <item quantity="one">Mover %d a la papelera</item>
+        <item quantity="many">Mover %d a la papelera</item>
+        <item quantity="other">Mover %d a la papelera</item>
+    </plurals>
+    <plurals name="kept_count">
+        <item quantity="one">%d conservado</item>
+        <item quantity="many">%d de conservados</item>
+        <item quantity="other">%d conservados</item>
+    </plurals>
+    <plurals name="to_delete_count">
+        <item quantity="one">%d marcado para borrar</item>
+        <item quantity="many">%d de marcados para borrar</item>
+        <item quantity="other">%d marcados para borrar</item>
+    </plurals>
+    <plurals name="hidden_pending">
+        <item quantity="one">Queda %d por revisar fuera de este filtro.</item>
+        <item quantity="many">Quedan %d de archivos por revisar fuera de este filtro.</item>
+        <item quantity="other">Quedan %d por revisar fuera de este filtro.</item>
+    </plurals>
+</resources>
